@@ -3,42 +3,53 @@
 <title>PowerFit con Nathalia | Empezá el año cumpliendo tu meta</title>
 <meta name="description" content="PowerFit, tu transformación integral de 30 días para cumplir tu meta sin abandonar. Empieza el 11 de enero, 100% online y en español.">
 <style>
-:root{--turquesa:#0E6B66;--terracota:#D97B54;--dorado:#D4AF6A;--crema:#F5EFE3;--texto:#21332F;--blanco:#FFFDF8}
-*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
-main{max-width:760px;margin:auto;padding:28px 20px 48px}
-.marca{color:var(--turquesa);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem}
-h1{color:var(--turquesa);font-family:Georgia,serif;font-size:clamp(2.2rem,9vw,4rem);line-height:1.05;margin:.4em 0}
-h2{color:var(--turquesa);margin:1.6em 0 .5em;font-size:1.5rem}
-.foto{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:28px;border:4px solid var(--dorado);display:block}
-.foto-sec{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;display:block;margin:26px 0}
-.foto-ancha{aspect-ratio:5/6;object-position:center}
-.foto-lider{aspect-ratio:4/5;object-position:center 25%;border:4px solid var(--dorado)}
-.boton{display:block;text-align:center;background:var(--terracota);color:#fff;font-weight:700;font-size:1.15rem;padding:16px 22px;border-radius:999px;text-decoration:none;margin:28px 0;box-shadow:0 10px 24px rgba(217,123,84,.35)}
-.destacado{background:var(--turquesa);color:#fff;border-radius:22px;padding:22px;margin:26px 0}
-.destacado strong{color:var(--dorado)}
-ul,ol{padding:0;list-style:none;display:grid;gap:10px}
-li{background:var(--blanco);border-left:5px solid var(--dorado);border-radius:14px;padding:14px 16px}
-.faq{background:var(--blanco);border-radius:16px;padding:18px;margin:12px 0}
-.faq b{color:var(--turquesa)}
+:root{--turquesa:#0E6B66;--turquesa-oscuro:#0A4F4B;--terracota:#D97B54;--dorado:#D4AF6A;--crema:#F5EFE3;--texto:#21332F;--blanco:#FFFDF8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--texto);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.65;padding-bottom:92px}
+main{max-width:680px;margin:auto;padding:30px 20px 44px}
+p{margin:0 0 1em}
+.marca{color:var(--turquesa);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;margin-bottom:10px}
+h1{color:var(--turquesa-oscuro);font-family:Georgia,serif;font-size:clamp(2.15rem,8.5vw,3.4rem);line-height:1.08;margin:0 0 18px}
+h2{color:var(--turquesa-oscuro);font-family:Georgia,serif;font-size:clamp(1.65rem,6vw,2.15rem);line-height:1.2;margin:2em 0 .55em}
+.foto{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 38%;border-radius:24px;border:3px solid var(--dorado);display:block;margin:8px 0 24px}
+.foto-sec{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 42%;border-radius:22px;display:block;margin:22px 0}
+.foto-lider{max-width:520px;margin:22px auto;aspect-ratio:4/3;object-position:center 22%;border:3px solid var(--dorado)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px}
+.chip{background:#fff;border:1.5px solid var(--dorado);color:var(--turquesa-oscuro);font-weight:700;font-size:.92rem;padding:7px 13px;border-radius:999px}
+.boton{display:block;text-align:center;background:var(--terracota);color:#fff;font-weight:800;font-size:1.22rem;letter-spacing:.01em;padding:18px 24px;border-radius:999px;text-decoration:none;margin:26px 0;box-shadow:0 12px 26px rgba(217,123,84,.42);border:2px solid #c7663f}
+.boton:active{transform:scale(.99)}
+.destacado{background:var(--turquesa);color:#fff;border-radius:24px;padding:26px 24px;margin:28px 0;font-size:1.08rem}
+.destacado p{margin:0 0 .7em}.destacado p:last-child{margin:0}
+.destacado strong{color:#FFE3A3;font-size:1.18em;line-height:1.45}
+.frase{font-family:Georgia,serif;font-size:clamp(1.45rem,5.8vw,1.9rem);line-height:1.3;color:var(--turquesa-oscuro);border-left:6px solid var(--terracota);padding:6px 0 6px 18px;margin:30px 0}
+ul,ol{padding:0;list-style:none;display:grid;gap:12px;margin:18px 0}
+li{background:var(--blanco);border-left:6px solid var(--dorado);border-radius:16px;padding:16px 18px;font-size:1.02rem}
+.faq{background:var(--blanco);border:1px solid #eadfc8;border-radius:18px;padding:20px;margin:14px 0}
+.faq b{display:block;color:var(--turquesa-oscuro);font-size:1.22rem;line-height:1.3;margin-bottom:6px}
+.cta-fijo{position:fixed;left:0;right:0;bottom:0;background:rgba(245,239,227,.96);backdrop-filter:blur(8px);padding:12px 16px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(33,51,47,.14);z-index:10}
+.cta-fijo a{display:block;max-width:640px;margin:auto;text-align:center;background:var(--terracota);color:#fff;font-weight:800;font-size:1.12rem;padding:15px 20px;border-radius:999px;text-decoration:none;box-shadow:0 10px 22px rgba(217,123,84,.4)}
 footer{text-align:center;color:var(--turquesa);margin-top:36px;font-size:.95rem}
+@media(min-width:760px){body{font-size:19px}main{padding-top:44px}}
 </style></head><body><main>
 <p class="marca">Nathalia Acosta Delvalle · PowerFit</p>
 <h1>Empezá el año cumpliendo tu meta: 30 días para crear hábitos que se sostienen</h1>
 <img class="foto" src="powerfit-trineo.jpg" alt="Nathalia empujando el trineo en HYROX">
+<div class="chips"><span class="chip">Empieza el 11 de enero</span><span class="chip">100% online</span><span class="chip">En español</span><span class="chip">Edición 19</span></div>
+<a class="boton" href="https://wa.me/595994850890?text=Hola%20Nathalia%2C%20quiero%20mi%20lugar%20en%20PowerFit">Quiero mi lugar en PowerFit</a>
 <p>Hola, soy Nathalia 🥰 Soy paraguaya, viví muchos años fuera y volví a mis raíces para emprender y vivir de mis proyectos. He creado el hábito de cuidarme, de entrenar, para sentirme bien, fuerte y alineada conmigo.</p>
 <p>Todas nos ponemos metas al iniciar el año para sentirnos física y mentalmente mejor. Y está bien.</p>
-<p>Pero de verdad, ¿te sentís capaz de cumplirlas y no abandonarlas en el proceso?</p>
+<p class="frase">Pero de verdad, ¿te sentís capaz de cumplirlas y no abandonarlas en el proceso?</p>
 <div class="destacado"><p><strong>Hoy quiero compartirte PowerFit, tu transformación integral de 30 días para cumplir tu meta sin abandonar.</strong></p>
 <p>PowerFit ya va por su edición número 19, con resultados comprobados de mujeres que ya lo hicieron.</p></div>
-<img class="foto-sec" src="powerfit-skierg.jpg" alt="Nathalia entrenando en HYROX" loading="lazy">
 <p>PowerFit te ayuda a crear el hábito de cuidarte a través de una transformación integral: con plan de alimentación, guía de suplementos, rutinas de ejercicios para casa o en gimnasio, clases de cocina o recetas saludables, clases en vivo y seguimiento diario por WhatsApp dentro de una comunidad activa y alegre.</p>
 <p>Empezamos el 11 de enero, desde donde quieras. 100% online y en español.</p>
 <a class="boton" href="https://wa.me/595994850890?text=Hola%20Nathalia%2C%20quiero%20mi%20lugar%20en%20PowerFit">Quiero mi lugar en PowerFit</a>
-<h2>El error no es tu falta de voluntad.</h2>
+<p class="frase">El error no es tu falta de voluntad.</p>
 <p>Te ponés metas en enero para sentirte física y mentalmente mejor, porque subiste de peso en las fiestas, y eso es normal. Empezás el año motivada, sin embargo siempre terminás abandonando.</p>
 <p>No es porque no quieras o porque te falte voluntad, sino porque no construís el hábito de cuidarte. Crear ese hábito necesita acompañamiento, comunidad y una rutina que sepas adaptar a tu vida.</p>
 <h2>¿Quién te acompaña?</h2>
-<img class="foto-sec foto-ancha" src="powerfit-llegada.jpg" alt="Nathalia llegando a la meta con alegría" loading="lazy">
+<img class="foto-sec" src="powerfit-llegada.jpg" alt="Nathalia llegando a la meta con alegría" loading="lazy">
 <p>Una comunidad activa y alegre con profesionales de la nutrición y del deporte, con un seguimiento diario por WhatsApp. Y yo, Nathalia, acompañándote en el proceso desde el inicio, estés donde estés.</p>
 <h2>¿Qué incluye PowerFit?</h2>
 <ul><li>Plan de alimentación</li><li>Guía de rutina de ejercicios para casa o gimnasio</li><li>Masterclass de nutrición, recetas saludables y empoderamiento</li><li>Clases de ejercicios en vivo</li><li>Guía de cómo tomar los suplementos efectivamente</li><li>Seguimiento diario por WhatsApp</li><li>Tu kit de transformación, según tu meta</li></ul>
@@ -46,7 +57,6 @@ footer{text-align:center;color:var(--turquesa);margin-top:36px;font-size:.95rem}
 <a class="boton" href="https://wa.me/595994850890?text=Hola%20Nathalia%2C%20quiero%20mi%20lugar%20en%20PowerFit">Quiero mi lugar en PowerFit</a>
 <h2>5 razones para empezar el 11 de enero</h2>
 <ol><li>1. No empezás sola: formás parte de una comunidad activa y alegre.</li><li>2. Creás el hábito de cuidarte a través de un plan de alimentación y rutinas para casa o gimnasio.</li><li>3. Es online y en español, estés donde estés.</li><li>4. Todo esto y mucho más viene incluido con tu kit de transformación.</li><li>5. Podés ganar premios gracias a tu transformación.</li></ol>
-<img class="foto-sec" src="powerfit-medalla.jpg" alt="Nathalia recibiendo su medalla" loading="lazy">
 <h2>Preguntas frecuentes</h2>
 <div class="faq"><b>¿Necesito saber entrenar?</b><br>No. Tenés rutinas para casa o gimnasio, a tu nivel, y te acompañamos paso a paso.</div>
 <div class="faq"><b>¿Cuánto tiempo me lleva por día?</b><br>Lo adaptás a tu vida. No es rígido, es crear el hábito de cuidarte.</div>
@@ -58,4 +68,5 @@ footer{text-align:center;color:var(--turquesa);margin-top:36px;font-size:.95rem}
 <p>Escribime y te cuento cómo asegurar tu lugar.</p>
 <a class="boton" href="https://wa.me/595994850890?text=Hola%20Nathalia%2C%20quiero%20mi%20lugar%20en%20PowerFit">Quiero mi lugar en PowerFit</a>
 <footer>Nathalia Acosta Delvalle</footer>
+<div class="cta-fijo"><a href="https://wa.me/595994850890?text=Hola%20Nathalia%2C%20quiero%20mi%20lugar%20en%20PowerFit">Quiero mi lugar en PowerFit</a></div>
 </main></body></html>
